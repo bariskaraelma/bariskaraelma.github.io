@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TurkScore: Türk müziği nota yazma programı | Barış Karaelma</title>
-<meta name="description" content="TurkScore, Türk makam müziği için ücretsiz nota yazma programıdır. Makam, usul ve koma arızalarını (AEU, THM) yazar, makama göre doğru perdelerle çalar. Windows ve Mac indirme. Geliştirici: Barış Karaelma.">
+<meta name="description" content="TurkScore, Türk makam müziği için ücretsiz nota yazma programıdır. Makam, usul ve Arel-Ezgi-Uzdilek (AEU) ile THM koma arızalarını yazar, makama göre doğru perdelerle çalar. Windows ve Mac indirme. Geliştirici: Barış Karaelma.">
 <meta name="author" content="Barış Karaelma">
-<meta name="keywords" content="TurkScore, Türk müziği nota yazma programı, makam nota programı, koma arızası, usul, AEU, THM, Barış Karaelma, Karaelma TurkScore">
+<meta name="keywords" content="TurkScore, Türk müziği nota yazma programı, makam nota programı, koma arızası, usul, Arel-Ezgi-Uzdilek, AEU, THM, Barış Karaelma, Karaelma TurkScore">
 <link rel="canonical" href="https://bariskaraelma.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="TurkScore: Türk müziği nota yazma programı">
@@ -21,10 +21,10 @@
   "@type": "SoftwareApplication",
   "name": "TurkScore",
   "alternateName": "Karaelma TurkScore",
-  "description": "Türk makam müziği nota yazma programı: makam, usul, AEU ve THM koma arızaları, makama göre perde ayarı.",
+  "description": "Türk makam müziği nota yazma programı: makam, usul, Arel-Ezgi-Uzdilek (AEU) ve THM koma arızaları, makama göre perde ayarı.",
   "applicationCategory": "MultimediaApplication",
   "operatingSystem": "Windows, macOS",
-  "softwareVersion": "0.4",
+  "softwareVersion": "0.5",
   "inLanguage": "tr",
   "license": "https://www.gnu.org/licenses/gpl-3.0.html",
   "url": "https://bariskaraelma.github.io/",
@@ -45,14 +45,14 @@
 <body>
 <header>
   <h1>TurkScore: Türk müziği nota yazma programı</h1>
-  <p><strong>TurkScore</strong>, Türk makam müziği notası yazmak için geliştirilmiş ücretsiz, açık kaynaklı bir programdır. Makam, usul ve koma arızalarını (AEU ve THM) eklentisiz, yerleşik olarak yazar ve notaları yazıldığı makamın perdeleriyle çalar. Geliştirici: <strong>Barış Karaelma</strong>.</p>
+  <p><strong>TurkScore</strong>, Türk makam müziği notası yazmak için geliştirilmiş ücretsiz, açık kaynaklı bir programdır. Makam, usul ve Arel-Ezgi-Uzdilek (AEU) ile THM koma arızalarını eklentisiz, yerleşik olarak yazar ve notaları yazıldığı makamın perdeleriyle çalar. Geliştirici: <strong>Barış Karaelma</strong>.</p>
 </header>
 <main>
   <h2 id="indir">TurkScore indir</h2>
   <p>
-    <a class="btn" href="https://github.com/bariskaraelma/TurkScore/releases/download/turkscore-0.4/TurkScore-0.4-Windows.zip">Windows için indir (0.4)</a>
-    <a class="btn" href="https://github.com/bariskaraelma/TurkScore/releases/download/turkscore-0.4/TurkScore-0.4-Mac.dmg">Mac için indir (0.4)</a><br>
-    <small>Windows sürümü taşınabilirdir, kurulum gerekmez: zip dosyasını bir klasöre çıkarıp (zip'in içinden açmayın) <code>TurkScore</code> klasöründeki <strong>TurkScore</strong> kısayoluna çift tıklayın (yaklaşık 145 MB). Mac sürümü macOS 12 ve sonrası, Apple Silicon ve Intel içindir (yaklaşık 200 MB). Program imzasız olduğu için ilk açılışta Windows'ta "Ek bilgi → Yine de çalıştır", Mac'te "Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç" gerekebilir. GitHub hesabı gerekmez.
+    <a class="btn" href="https://github.com/bariskaraelma/TurkScore/releases/download/turkscore-0.5/TurkScore-0.5-Windows.zip">Windows için indir (0.5)</a>
+    <a class="btn" href="https://github.com/bariskaraelma/TurkScore/releases/download/turkscore-0.5/TurkScore-0.5-Mac.dmg">Mac için indir (0.5)</a><br>
+    <small>Windows sürümü taşınabilirdir, kurulum gerekmez: zip dosyasını bir klasöre çıkarıp (zip'in içinden açmayın) <code>TurkScore</code> klasöründeki <strong>TurkScore</strong> kısayoluna çift tıklayın (yaklaşık 150 MB). Mac sürümü macOS 12 ve sonrası, Apple Silicon ve Intel içindir (yaklaşık 200 MB). Program imzasız olduğu için ilk açılışta Windows'ta "Ek bilgi → Yine de çalıştır", Mac'te "Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç" gerekebilir. GitHub hesabı gerekmez.
     <a href="https://github.com/bariskaraelma/TurkScore/releases/latest">Bütün sürümler</a>.</small>
   </p>
 
@@ -77,13 +77,16 @@
     <li><strong>Solfej:</strong> do re mi diye okuduğunuz ezgiyi mikrofondan ya da ses dosyasından notaya yazar.</li>
     <li><strong>Duyum işaretleri:</strong> notaya +n / -n mandal işareti; yalnız çalarken duyulur, baskıda görünmez.</li>
     <li><strong>Makam Eğitimi:</strong> makam dizileri, usuller ve örnek eserlerle hazır dersler.</li>
+    <li><strong>Başlarken:</strong> programı adım adım tanıtan, açılıp denenebilir kısa kartlar.</li>
+    <li><strong>Özkan Seyirleri:</strong> İsmail Hakkı Özkan'ın makam seyirleri, kaynağıyla, notadan açılıp dinlenebilir.</li>
+    <li><strong>TurkScore dosyaları (.tscz):</strong> çift tıklanınca TurkScore'da açılır; kurulu bir MuseScore'un .mscz dosyalarına dokunulmaz.</li>
   </ul>
 
   <h2>TurkScore hakkında</h2>
   <p>TurkScore, açık kaynaklı <a href="https://musescore.org">MuseScore Studio</a> 4.7 üzerine kuruludur ve aynı lisansla, GNU GPL v3 ile dağıtılır. Kaynak kodu: <a href="https://github.com/bariskaraelma/TurkScore">github.com/bariskaraelma/TurkScore</a>.</p>
 
   <h2 lang="en">English</h2>
-  <p lang="en"><strong>TurkScore</strong> is a free, open-source Turkish makam music notation software for Windows and Mac, built on MuseScore Studio 4.7. It writes makam key signatures, usul rhythm cycles and the AEU and THM comma accidentals, and plays scores in the tuning of their makam. Version 0.4 adds Solfej: sing or upload solfège (do re mi) and it is written into the score. Developer: Barış Karaelma. <a href="https://github.com/bariskaraelma/TurkScore/releases/latest">Download</a>.</p>
+  <p lang="en"><strong>TurkScore</strong> is a free, open-source Turkish makam music notation software for Windows and Mac, built on MuseScore Studio 4.7. It writes makam key signatures, usul rhythm cycles and the Arel-Ezgi-Uzdilek (AEU) and THM comma accidentals, and plays scores in the tuning of their makam. Version 0.5 adds its own .tscz score files, Getting Started cards and İsmail Hakkı Özkan's makam seyirs; version 0.4 added Solfej: sing or upload solfège (do re mi) and it is written into the score. Developer: Barış Karaelma. <a href="https://github.com/bariskaraelma/TurkScore/releases/latest">Download</a>.</p>
 </main>
 <footer>
   <p>© 2026 Barış Karaelma · <a href="https://github.com/bariskaraelma/TurkScore">Kaynak kod</a> · <a href="https://github.com/bariskaraelma/TurkScore/releases/latest">Sürümler</a></p>
